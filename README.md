@@ -96,3 +96,4 @@ The app will be available at `http://localhost:5173`.
 4. **localStorage persistence**: The Form Builder store uses Zustand's `persist` middleware so form fields survive page refreshes.
 
 5. **Dynamic page titles**: The Layout component listens to route changes via `useLocation` and updates `document.title` accordingly.
+# taskForge
