@@ -1,0 +1,23 @@
+.error {
+  text-align: center;
+  padding: 2rem;
+  color: #dc3545;
+}
+
+.error p {
+  margin-bottom: 1rem;
+}
+
+.retry {
+  padding: 0.5rem 1.2rem;
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.retry:hover {
+  background: #c82333;
+}

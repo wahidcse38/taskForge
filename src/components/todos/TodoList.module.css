@@ -1,0 +1,19 @@
+.list {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.empty {
+  padding: 2rem;
+  text-align: center;
+  color: #999;
+}
+
+.count {
+  font-size: 0.85rem;
+  color: #666;
+  text-align: right;
+  margin-bottom: 0.75rem;
+}

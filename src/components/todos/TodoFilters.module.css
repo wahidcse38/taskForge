@@ -1,0 +1,61 @@
+.filters {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.filterGroup label {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: #555;
+  text-transform: capitalize;
+  letter-spacing: 0.03em;
+}
+
+.filterGroup {
+  flex: 1;
+}
+
+.filterGroup select {
+  width: 100%;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: #fff;
+}
+
+.resetBtn {
+  align-self: flex-end;
+  padding: 0.45rem 1rem;
+  background: #e94560;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.15s;
+}
+
+.resetBtn:hover {
+  background: #d63851;
+}
+
+@media (max-width: 500px) {
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .resetBtn {
+    align-self: stretch;
+  }
+}

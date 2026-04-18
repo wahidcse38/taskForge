@@ -1,0 +1,53 @@
+.options {
+  margin-top: 0.5rem;
+  padding-left: 0;
+  border-left: none;
+}
+
+.optionsLabel {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 0.4rem;
+}
+
+.optionRow {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+
+.optionRow input {
+  flex: 1;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  color: #dc3545;
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 0 0.3rem;
+  line-height: 1;
+}
+
+.addBtn {
+  margin-top: 0.3rem;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.8rem;
+  border: 1px dashed #ccc;
+  border-radius: 4px;
+  background: #fafafa;
+  cursor: pointer;
+  color: #555;
+}
+
+.addBtn:hover {
+  border-color: #999;
+  background: #f0f0f0;
+}

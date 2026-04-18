@@ -1,0 +1,59 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.heading {
+  font-size: 1.8rem;
+  margin-right: auto;
+  margin-right: 6rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.addBtn {
+  composes: btn;
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  color: #555;
+}
+
+.addBtn:hover {
+  background: #e9ecef;
+}
+
+.clearBtn {
+  composes: btn;
+  background: #e94560;
+  color: #fff;
+}
+
+.clearBtn:hover {
+  background: #d63851;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+}
+
+.previewBtn {
+  composes: btn;
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.previewBtn:hover {
+  background: #16213e;
+}
